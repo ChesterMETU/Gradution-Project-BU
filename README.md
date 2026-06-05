@@ -5,7 +5,7 @@ This repository contains the software architecture and simulation environment fo
 ## Key Features
 
 *   **Real-Time Hazard Detection:** Utilizes a custom-trained, lightweight YOLO object detector (fused architecture, ~9.47M parameters) for continuous environmental scanning without relying on cloud processing.
-*   ** Tracking & Stabilization:** Implements Non-Maximum Suppression (NMS), the ByteTrack algorithm, and a Simple Moving Average (SMA) filter to eliminate bounding box jitter and false-positive flickering.
+*   **Tracking & Stabilization:** Implements Non-Maximum Suppression (NMS), the ByteTrack algorithm, and a Simple Moving Average (SMA) filter to eliminate bounding box jitter and false-positive flickering.
 *   **Geometric Collision Logic:** Projects a dynamic Trapezoidal Safety Zone to evaluate only the bottom-center footprint of obstacles, reducing auditory spam for objects outside the user's immediate walking path.
 *   **Cognitive VLM Interception:** Features on-demand integration with the Moondream2 Vision-Language Model (VLM). Triggered via voice commands, it performs semantic exploration (e.g., reading storefront signs) and target verification.
 *   **Active Target Navigation:** Offloads visual tracking to a OpenCV CSRT tracker once a specific target is verified, providing continuous directional guidance.
