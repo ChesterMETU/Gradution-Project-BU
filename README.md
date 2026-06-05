@@ -15,10 +15,10 @@ This repository contains the software architecture and simulation environment fo
 
 ## System Architecture
 
-The core architecture circumvents hardware bottlenecks through a multi-threaded execution pipeline[cite: 3]:
-1.  **Main Vision Loop:** Handles frame acquisition, YOLO inference, and geometric filtering[cite: 3].
-2.  **Task-Specific VLM Threads:** Dynamically spawned to crop Region of Interests (ROIs) and process language queries without freezing the camera feed[cite: 3].
-3.  **Background Audio Threads:** Manage continuous 3D spatial audio rendering and Text-to-Speech capabilities[cite: 3].
+The core architecture circumvents hardware bottlenecks through a multi-threaded execution pipeline:
+1.  **Main Vision Loop:** Handles frame acquisition, YOLO inference, and geometric filtering.
+2.  **Task-Specific VLM Threads:** Dynamically spawned to crop Region of Interests (ROIs) and process language queries without freezing the camera feed.
+3.  **Background Audio Threads:** Manage continuous 3D spatial audio rendering and Text-to-Speech capabilities.
 
 ## Dataset and Performance
 
